@@ -1,0 +1,49 @@
+[build-system]
+requires = ['setuptools', 'wheel']
+s_require = ['numpy', 'pandas']
+build-backend = 'setuptools.build_meta'
+
+[project]
+name = "pediatric-icu-drug-titration-calculator"
+version = "0.1.0"
+authors = [
+    {name = "Your Name", email = "your.email@example.com"},
+]
+description = "A system for calculating drug dosages in a pediatric ICU setting."
+readme = "README.md"
+license = {file = "LICENSE"}
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://github.com/alibaba-cloud-platform/pediatric-icu-drug-titration-calculator"
+Documentation = "https://github.com/alibaba-cloud-platform/pediatric-icu-drug-titration-calculator/blob/main/docs/user_guide.md"
+Bug Tracker = "https://github.com/alibaba-cloud-platform/pediatric-icu-drug-titration-calculator/issues"
+
+[project.scripts]
+"run-calculator" = "src.run_calculator:main"
+
+[tool.poetry]
+name = "pediatric-icu-drug-titration-calculator"
+version = "0.1.0"
+description = "A system for calculating drug dosages in a pediatric ICU setting."
+readme = "README.md"
+license = {file = "LICENSE"}
+
+[tool.poetry.dependencies]
+python = ">=3.8"
+
+[tool.poetry.dev-dependencies]
+pandas = "1.2.*"
+pytest = "6.*"
+
+[tool.black]
+line-length = 88
+
+[tool.isort]
+safe = true
+skip = ["venv"]

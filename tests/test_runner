@@ -1,0 +1,12 @@
+import unittest
+
+from src.run_calculator import run_calculator
+
+class TestCalculator(unittest.TestCase):
+    def test_run_calculator(self):
+        # Example test case
+        result = run_calculator()
+        self.assertIsNotNone(result)
+
+if __name__ == '__main__':
+    unittest.main()
